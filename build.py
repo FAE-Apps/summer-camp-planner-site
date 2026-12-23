@@ -31,7 +31,7 @@ for name, file in (('privacy', 'privacy-policy'), ('terms', 'terms-of-service'))
     body = markdown.markdown('\n'.join(text.splitlines()[1:]), extensions=['extra'])
     (OUT / f'{name}.html').write_text(page(title, body))
 
-support = f"""<p>Covered helps parents plan summer camp: a week-by-week grid that checks camp hours against your work hours, registration countdowns with alarms, Quick Fill for camp forms, and money and Dependent Care FSA tracking. Everything stays on your iPhone.</p>
+support = f"""<p>Covered helps parents plan summer camp: a week-by-week grid that checks camp hours against your work hours, registration countdowns with alarms, Quick Fill for camp forms, and money and Dependent Care FSA tracking. Your family's details stay on your iPhone.</p>
 <h2>Contact</h2>
 <p>Email <a href="mailto:{EMAIL}">{EMAIL}</a>. We usually reply within two business days. Please don't email your kids' health or contact details.</p>
 <h2>Common questions</h2>
@@ -40,7 +40,7 @@ support = f"""<p>Covered helps parents plan summer camp: a week-by-week grid tha
 <p><strong>I subscribed on another device. How do I get it here?</strong><br>Open Settings in Covered and tap Restore purchases while signed in with the same Apple ID.</p>
 <p><strong>Where is my family's information stored?</strong><br>Only on your iPhone. We never receive it. Use Settings › Export everything to keep your own backup, and Settings › Erase everything to delete it.</p>
 <p><strong>Does Covered give tax advice?</strong><br>No. The Dependent Care FSA tracker helps you keep records using published IRS rules. Your plan administrator decides what is reimbursed.</p>
-<p><strong>What does "Share anonymous usage" do?</strong><br>When it's on, Covered sends anonymous counts of which screens and features are used, so we know what to improve. It never includes names, kids' details, camp names or amounts. Turn it off any time in Settings.</p>
+<p><strong>What does "Share anonymous usage data" do?</strong><br>When it's on, Covered sends anonymous events about which screens and features are used, so we know what to improve. It never includes names, kids' details, camp names or amounts. Turn it off any time in Settings.</p>
 """
 (OUT / 'index.html').write_text(page('Support', support))
 print('built', sorted(p.name for p in OUT.glob('*.html')))
