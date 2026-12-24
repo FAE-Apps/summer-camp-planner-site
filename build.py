@@ -20,7 +20,7 @@ def page(sub, body):
 <title>{html.escape(sub)} · {html.escape(NAME)}</title><link rel="stylesheet" href="style.css"></head><body><main>
 <header><img src="icon.png" alt=""><div><h1>Covered</h1><small>{html.escape(sub)}</small></div></header>
 {body}
-<nav><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
+<nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
 </main></body></html>
 """
 
@@ -38,9 +38,10 @@ support = f"""<p>Covered helps parents plan summer camp: a week-by-week grid tha
 <p><strong>What's free, and what is Covered+?</strong><br>Free covers one kid, up to four camps and registration alarms for one camp, plus the grid, hour gaps, money and FSA tracking. Covered+ adds unlimited kids, camps and alarms. It's an auto-renewable subscription, monthly or yearly, with a 1-week free trial for new subscribers. The price is shown in the app before you buy.</p>
 <p><strong>How do I cancel or change my subscription?</strong><br>Go to <a href="https://apps.apple.com/account/subscriptions">your App Store subscriptions</a>. Cancel at least 24 hours before the period ends to avoid the next charge. Nothing you added is ever locked if you cancel.</p>
 <p><strong>I subscribed on another device. How do I get it here?</strong><br>Open Settings in Covered and tap Restore purchases while signed in with the same Apple ID.</p>
-<p><strong>Where is my family's information stored?</strong><br>Only on your iPhone. We never receive it. Use Settings › Export everything to keep your own backup, and Settings › Erase everything to delete it.</p>
+<p><strong>My alarm didn't show. What should I check?</strong><br>Open Sign-ups in Covered: it says so if notifications are off. A Focus such as Sleep can also hold alerts back, so don't rely on the app as your only reminder.</p>
+<p><strong>Where is my family's information stored?</strong><br>On your iPhone. We never receive it. If you back up your iPhone, that backup includes your plan so it can come back on a new phone, but not allergies, medications, doctor, insurance or kid notes. Use Settings › Export everything to keep a full copy, and Settings › Erase everything to delete it.</p>
 <p><strong>Does Covered give tax advice?</strong><br>No. The Dependent Care FSA tracker helps you keep records using published IRS rules. Your plan administrator decides what is reimbursed.</p>
 <p><strong>What does "Share anonymous usage data" do?</strong><br>When it's on, Covered sends anonymous events about which screens and features are used, so we know what to improve. It never includes names, kids' details, camp names or amounts. Turn it off any time in Settings.</p>
 """
-(OUT / 'index.html').write_text(page('Support', support))
+(OUT / 'support.html').write_text(page('Support', support))
 print('built', sorted(p.name for p in OUT.glob('*.html')))

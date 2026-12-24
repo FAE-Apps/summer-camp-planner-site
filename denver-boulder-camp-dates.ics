@@ -1,0 +1,219 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Covered//Camp sign-up dates//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Denver and Boulder camp sign-ups 2027
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-0-20270111@covered
+DTSTAMP:20261224T000000Z
+DTSTART:20270111T170000Z
+DTEND:20270111T173000Z
+SUMMARY:JCC Denver Camp Shai sign-ups open: J Perks Pass holders
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://www.jcc
+ denver.org/camps/camp-shai/
+URL:https://www.jccdenver.org/camps/camp-shai/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-1-20270112@covered
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+SUMMARY:Young Americans Center summer camps sign-ups open: Everyone (3rd 
+ to 8th grade)
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://yacente
+ r.org/summer-camp/
+URL:https://yacenter.org/summer-camp/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-2-20270114@covered
+DTSTAMP:20261224T000000Z
+DTSTART:20270114T133000Z
+DTEND:20270114T140000Z
+SUMMARY:Boulder Young Explorers (Lafayette) sign-ups open: Everyone
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://boulder
+ youngexplorers.com/
+URL:https://boulderyoungexplorers.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-3-20270114@covered
+DTSTAMP:20261224T000000Z
+DTSTART:20270114T170000Z
+DTEND:20270114T173000Z
+SUMMARY:JCC Denver Camp Shai sign-ups open: 2026 camp families
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://www.jcc
+ denver.org/camps/camp-shai/
+URL:https://www.jccdenver.org/camps/camp-shai/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-4-20270119@covered
+DTSTAMP:20261224T000000Z
+DTSTART:20270119T153000Z
+DTEND:20270119T160000Z
+SUMMARY:City of Boulder camps sign-ups open: City of Boulder residents
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://boulder
+ colorado.gov/services/youth-camps
+URL:https://bouldercolorado.gov/services/youth-camps
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-5-20270120@covered
+DTSTAMP:20261224T000000Z
+DTSTART:20270120T170000Z
+DTEND:20270120T173000Z
+SUMMARY:JCC Denver Camp Shai sign-ups open: New families
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://www.jcc
+ denver.org/camps/camp-shai/
+URL:https://www.jccdenver.org/camps/camp-shai/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-6-20270120@covered
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:YMCA of Metro Denver summer camp sign-ups open: YMCA members
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://denvery
+ mca.org/programs/youth-programs/summer-day-camp
+URL:https://denverymca.org/programs/youth-programs/summer-day-camp
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-7-20270121@covered
+DTSTAMP:20261224T000000Z
+DTSTART:20270121T163000Z
+DTEND:20270121T170000Z
+SUMMARY:Colorado Academy summer camps sign-ups open: Everyone
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://www.col
+ oradoacademysummer.org/
+URL:https://www.coloradoacademysummer.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-8-20270125@covered
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+SUMMARY:Denver Museum of Nature & Science camps sign-ups open: Giving Clu
+ b members
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://www.dmn
+ s.org/programs-and-events/science-camps/
+URL:https://www.dmns.org/programs-and-events/science-camps/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-9-20270126@covered
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270126
+SUMMARY:Denver Museum of Nature & Science camps sign-ups open: All other 
+ member levels
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://www.dmn
+ s.org/programs-and-events/science-camps/
+URL:https://www.dmns.org/programs-and-events/science-camps/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-10-20270127@covered
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:YMCA of Metro Denver summer camp sign-ups open: The public
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://denvery
+ mca.org/programs/youth-programs/summer-day-camp
+URL:https://denverymca.org/programs/youth-programs/summer-day-camp
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-boulder-camp-dates-11-20270202@covered
+DTSTAMP:20261224T000000Z
+DTSTART:20270202T153000Z
+DTEND:20270202T160000Z
+SUMMARY:City of Boulder camps sign-ups open: Non-residents
+DESCRIPTION:Checked 2026-12-24. Confirm on the camp page: https://boulder
+ colorado.gov/services/youth-camps
+URL:https://bouldercolorado.gov/services/youth-camps
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Camp sign-up
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
