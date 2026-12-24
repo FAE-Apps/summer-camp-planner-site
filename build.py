@@ -20,7 +20,7 @@ def page(sub, body):
 <title>{html.escape(sub)} · {html.escape(NAME)}</title><link rel="stylesheet" href="style.css"></head><body><main>
 <header><img src="icon.png" alt=""><div><h1>Covered</h1><small>{html.escape(sub)}</small></div></header>
 {body}
-<nav><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
+<nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
 </main></body></html>
 """
 
@@ -42,5 +42,5 @@ support = f"""<p>Covered helps parents plan summer camp: a week-by-week grid tha
 <p><strong>Does Covered give tax advice?</strong><br>No. The Dependent Care FSA tracker helps you keep records using published IRS rules. Your plan administrator decides what is reimbursed.</p>
 <p><strong>What does "Share anonymous usage" do?</strong><br>When it's on, Covered sends anonymous counts of which screens and features are used, so we know what to improve. It never includes names, kids' details, camp names or amounts. Turn it off any time in Settings.</p>
 """
-(OUT / 'index.html').write_text(page('Support', support))
+(OUT / 'support.html').write_text(page('Support', support))
 print('built', sorted(p.name for p in OUT.glob('*.html')))

@@ -1,0 +1,27 @@
+{
+  "slug": "denver-boulder-camp-dates",
+  "area": "Denver and Boulder",
+  "tz": "America/Denver",
+  "tzname": "Mountain time",
+  "checked": "2026-12-24",
+  "rows": [
+    {"date": "2027-01-11", "time": "10:00", "camp": "JCC Denver Camp Shai", "who": "J Perks Pass holders", "url": "https://www.jccdenver.org/camps/camp-shai/"},
+    {"date": "2027-01-12", "camp": "Young Americans Center summer camps", "who": "Everyone (3rd to 8th grade)", "url": "https://yacenter.org/summer-camp/"},
+    {"date": "2027-01-14", "time": "06:30", "camp": "Boulder Young Explorers (Lafayette)", "who": "Everyone", "url": "https://boulderyoungexplorers.com/"},
+    {"date": "2027-01-14", "time": "10:00", "camp": "JCC Denver Camp Shai", "who": "2026 camp families", "url": "https://www.jccdenver.org/camps/camp-shai/"},
+    {"date": "2027-01-19", "time": "08:30", "camp": "City of Boulder camps", "who": "City of Boulder residents", "url": "https://bouldercolorado.gov/services/youth-camps"},
+    {"date": "2027-01-20", "camp": "YMCA of Metro Denver summer camp", "who": "YMCA members", "url": "https://denverymca.org/programs/youth-programs/summer-day-camp"},
+    {"date": "2027-01-20", "time": "10:00", "camp": "JCC Denver Camp Shai", "who": "New families", "url": "https://www.jccdenver.org/camps/camp-shai/"},
+    {"date": "2027-01-21", "time": "09:30", "camp": "Colorado Academy summer camps", "who": "Everyone", "url": "https://www.coloradoacademysummer.org/"},
+    {"date": "2027-01-25", "camp": "Denver Museum of Nature & Science camps", "who": "Giving Club members", "url": "https://www.dmns.org/programs-and-events/science-camps/"},
+    {"date": "2027-01-26", "camp": "Denver Museum of Nature & Science camps", "who": "All other member levels", "url": "https://www.dmns.org/programs-and-events/science-camps/"},
+    {"date": "2027-01-27", "camp": "YMCA of Metro Denver summer camp", "who": "The public", "url": "https://denverymca.org/programs/youth-programs/summer-day-camp"},
+    {"date": "2027-02-02", "time": "08:30", "camp": "City of Boulder camps", "who": "Non-residents", "url": "https://bouldercolorado.gov/services/youth-camps"}
+  ],
+  "undated": [
+    {"camp": "Renaissance Adventures", "note": "mid-January", "url": "https://www.renaissanceadventures.com/kids-camps-boulder-denver/summer-camps/"},
+    {"camp": "CSU Spur, Denver", "note": "January; there is an interest form", "url": "https://csuspur.org/camps/"},
+    {"camp": "Denver Zoo Safari Camps", "note": "the page says to check back in early February", "url": "https://denverzoo.org/safari-camps/"},
+    {"camp": "Colorado Mountain Ranch, Boulder", "note": "already open for 2027", "url": "https://www.coloradomountainranch.com/"}
+  ]
+}
