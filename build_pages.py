@@ -89,11 +89,11 @@ for a in areas:
     page(f"{a['slug']}.html", f"{a['area']} summer camp registration dates 2027", f"When 2027 summer camp sign-ups open in {a['area']}, with sources and a calendar file. Last checked {checked_text}.", body)
 
 links = ''.join(f"<li><a href=\"{a['slug']}.html\">{e(a['area'])}</a>: {len(a['rows'])} dates, with sources and a calendar file</li>" for a in areas)
-home = f"""<section class="hero"><div><p class="crumb"><img src="icon.png" alt="" width="28" height="28"> Covered: Summer Camp Planner</p>
+home = f"""<section class="hero"><div><p class="crumb"><img src="icon.png" alt="" width="28" height="28"> Summer Camp Planner: Covered</p>
 <h1>Camp ends at 3. You work until 5:30.</h1>
 <p class="lead">Covered shows which summer weeks and hours still need care, for every kid, and reminds you before each camp's registration opens.</p>
 <p><a class="btn" href="{STORE}">Get Covered on the App Store</a></p>
-<p class="muted">For iPhone, iOS 16.4 or later. Free for 1 kid, 4 camps and alarms for 1 camp. Covered+ adds more: $2.99 a month or $14.99 a year in the US, with a 1-week free trial for new subscribers.</p></div>
+<p class="muted">For iPhone, iOS 16.4 or later. Free for 1 kid, 4 camps and alarms for 1 camp. Covered+ adds more: $19.99 a year in the US with a 2-week free trial for new subscribers, or $4.99 a month.</p></div>
 <img class="shot" src="shots/03-week.png" alt="A week in Covered: camp hours checked against work hours, with the uncovered time marked" width="1320" height="2868"></section>
 <section class="three">
 <div><h2>See the gaps</h2><p>Add your work hours and commute. Covered checks every camp day against them and marks the time nobody is covering.</p></div>
